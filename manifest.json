@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "geronimopc.moto-buds",
+  "name": "Moto Buds 2",
+  "version": "1.0.0",
+  "author": "geronimopc",
+  "description": "Moto Buds 2 battery and connection controls",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "Moto Buds 2",
+    "description": "Moto Buds 2 battery and connection controls",
+    "category": "Audio",
+    "allowMultiple": false,
+    "defaultSection": "center"
+  }
+}

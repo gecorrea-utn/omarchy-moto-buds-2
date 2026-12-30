@@ -1,0 +1,17 @@
+{
+  "name": "Moto Buds 2",
+  "tooltipMissing": "Moto Buds 2 not found",
+  "tooltipDisconnected": "Moto Buds 2 disconnected",
+  "tooltipConnected": "Moto Buds 2 connected",
+  "tooltipConnectedBattery": "Moto Buds 2 — %1% battery",
+  "connected": "Connected",
+  "disconnected": "Disconnected",
+  "battery": "Battery",
+  "batteryValue": "%1%",
+  "batteryUnavailable": "Unavailable",
+  "leftBattery": "Left",
+  "rightBattery": "Right",
+  "caseBattery": "Case",
+  "connect": "Connect",
+  "disconnect": "Disconnect"
+}
